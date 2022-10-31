@@ -27,3 +27,33 @@
 
 # package-lock.json
 * Indica las dependencias de las librerias que están instalado en el proyecto y sus respecitvas versiones
+
+***
+
+# Carpeta src
+## favicon.ico
+* Icono de la pestaña
+
+## index.html
+* Archivo donde Angular trabaja; todo el renderizado se va a realizar sobre este archivo
+
+## main.ts
+* Archivo que va a llamar el servidor de angular para levantar el proyecto
+
+## polyfills.ts
+* Parches para el navegador
+
+## styles.scss
+* Archivos de estilos global
+
+## test.ts
+* Archivo que va a llamar al momento de realizar el testing
+
+## Carpeta app
+* Carpeta que incluye todo nuestro código
+
+## Carpeta assets
+* Carpeta donde vamos a colocar todos nuestros archivos estáticos (Imagenes, logos, videos,audios, etc) todo lo que queremos que angular no compile
+
+## Carpeta environments
+* Especificamos los ambientes de trabajo que tenemos (por defecto angular crea el ambiente de producción y el de desarrollo)
