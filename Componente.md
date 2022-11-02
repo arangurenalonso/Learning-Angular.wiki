@@ -16,7 +16,7 @@
 # Estructura básica de un componente
 * Class: Todo componente es una clase
 * @Component -> Decorador que indica que la clase es un componente; recibe como parámetro lo siguiente
-  * **selector**: Parámetro obligatorio; donde definimos el selector que utilizaremos para invocar al componente dentro del HTML; el selector se puede definir como:
+  * **selector**: Parámetro obligatorio; donde definimos el selector que utilizaremos para cargar el componente dentro de de otros componentes; el selector se puede definir como:
       * Etiqueta: Usualmente usamos selectores tipo etiqueta para llamar a los componentes
         * Ejemplo -> selector: 'amb-home',
       * Clase: No es usado
