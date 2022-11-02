@@ -38,7 +38,9 @@
 * Archivo donde Angular trabaja; todo el renderizado se va a realizar sobre este archivo
 
 ## main.ts
-* Archivo que va a llamar el servidor de angular para levantar el proyecto
+* Archivo que va a llamar el servidor de angular para levantar el proyecto (Es el primer archivo que se ejecuta)
+* El main.ts ejecuta el archivo app.module.ts
+* El archivo app.module.ts ejecuta el app.component.ts
 
 ## polyfills.ts
 * Parches para el navegador
