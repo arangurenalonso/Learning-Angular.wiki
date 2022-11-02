@@ -48,9 +48,9 @@ export class HomeComponent {
 
 #  Llamado del componente en otro HTML
 * El llamado del componente se realiza a través del selector definido en el componente
-  * Selector de etiqueta: <amb-home></amb-home>.
-  * Selecto de clase: <div class=".amb-home"></div>; es decir busca una etiqueta que tenga la clase definida en el selector.
-  * Selecto de clase: <div amb-home></div>.; es decir busca cualquier etiqueta que tenga el atributo definido en el selector
+  * Selector de etiqueta: `<amb-home></amb-home>`.
+  * Selecto de clase: `<div class=".amb-home"></div>`; es decir busca una etiqueta que tenga la clase definida en el selector.
+  * Selecto de clase: `<div amb-home></div>`.; es decir busca cualquier etiqueta que tenga el atributo definido en el selector
 
 
 
