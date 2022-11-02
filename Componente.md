@@ -23,7 +23,7 @@
         * Ejemplo -> selector: '.amb-home',
       * Atributo: Usualmente usamos para las directivas
         * Ejemplo -> selector: '[amb-home]',
-  * **templateUrl**: Parámetro obligatorio; definimos el codigo HTML que se va a renderizar; este código HTML se puede definir dentro del las comillas o asociarlo a un HTML
+  * **templateUrl**: Parámetro obligatorio; vinculo un archivo HTML al componente en donde definimos el codigo HTML que se va a renderizar. 
   * **styleUrls**: Parámetro optativo; definimos las reglas de estilos para nuestros compoenntes.
     * Puedo definir varias reglas de estilos 
     * Los estilos definidos solo son aplicables dentro del template del componente; es decir angular encapsula los estilos al componente
