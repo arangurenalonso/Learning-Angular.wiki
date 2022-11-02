@@ -53,5 +53,11 @@ ng serve --o
 ng serve --port 4500
 ```
 
+## Crear un componente
+<p>No es necesario detener el servidor de angular</p>
 
+```
+ng generate component <nombre del componente> 
+ng g c <nombre del componente>
+```
 
