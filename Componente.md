@@ -17,8 +17,12 @@
 * Class: Todo componente es una clase
 * @Component -> Decorador que indica que la clase es un componente; recibe como parámetro lo siguiente
   * **selector**: Parámetro obligatorio; donde definimos el selector que utilizaremos para invocar al componente dentro del HTML; el selector se puede definir como:
-      * Etiqueta
-      * Clase
+      * Etiqueta: Usualmente usamos selectores tipo etiqueta para llamar a los componentes
+        * Ejemplo -> selector: 'amb-home',
+      * Clase: No es usado
+        * Ejemplo -> selector: '.amb-home',
+      * Atributo: Usualmente usamos para las directivas
+        * Ejemplo -> selector: '[amb-home]',
   * **templateUrl**: Parámetro obligatorio; definimos el codigo HTML que se va a renderizar; este código HTML se puede definir dentro del las comillas o asociarlo a un HTML
   * **styleUrls**: Parámetro optativo; definimos las hojas de estilo que vamos a asociar al componente
 * Export: Para que la clase sea visible y pueda ser importada dentro del módulo
@@ -41,3 +45,14 @@ export class HomeComponent {
   * El componente es registrado del parametro de declarations; colocamos el nombre de la clase
 
 ![image](https://user-images.githubusercontent.com/69709834/199563826-58a3e192-b114-453e-9c6a-40d2fb3e828a.png)
+
+* Llamado del componente en otro HTML
+  * El llamado del componente se realiza a través del selector definido en el componente
+    * Selector de etiqueta: <amb-home></amb-home>.
+    * Selecto de clase: <div class=".amb-home"></div>; es decir busca una etiqueta que tenga la clase definida en el selector.
+    * Selecto de clase: <div amb-home></div>.; es decir busca cualquier etiqueta que tenga el atributo definido en el selector
+
+
+
+
+
