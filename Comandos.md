@@ -32,13 +32,26 @@ ng g application <Nombre de la aplicación> --prefix <Nombre de prefijo>
 ## Levantar el proyecto
 * Levantar el proyecto en el puerto por defecto 4200
 <p><b>NOTA:</b> A partir de la Versión 12 al momento de levantar el proyecto se genera la cache de Angular; esto nos ayuda para refrescar los cambios más rápido; ya que utiliza la cache y solamente vuelve a genera nuevamente los archivos que han sido modificado, antes se genera tenia que transpilar todo para visualizar los cambios.</p>
+<p><b>NOTA:</b> CTRL + S para detener la aplicación.</p>
 
 ```
 ng serve
+
+ng s
 ```
 
+* Abrir en el navegador por defecto configurada en cada computadora
 
+```
+ng serve --open
 
+ng serve --o
+```
+* Abrir en un diferente puerto
+
+```
+ng serve --port 4500
+```
 
 
 
