@@ -1,0 +1,43 @@
+# Conceptos Básico
+## Decorador
+* Que es? Función que agrega funcionalidades (Atributos o métodos) a una clase, propiedad, método o a un parametro. 
+* los decoradores no funcionan en tiempo de ejecución sino en tiempo de compilación, antes de ejecutar el programa.
+* todos los decoradores de javascript empiezan con @
+* Todos los decoradores pertenecen a la librería de Angular '@angular/core';
+
+
+
+***
+
+# Nomenclatura
+* El nombre del archivo de componente debe tener como primera extención component y como segunda extención el ts que indica que es un archivo TypeScript.
+  * <nombre componente minuscula>.component.ts Ejm: home.component.ts
+
+# Estructura básica de un componente
+* Class: Todo componente es una clase
+* @Component -> Decorador que indica que la clase es un componente; recibe como parámetro lo siguiente
+  * **selector**: Parámetro obligatorio; donde definimos el selector que utilizaremos para invocar al componente dentro del HTML; el selector se puede definir como:
+      * Etiqueta
+      * Clase
+  * **templateUrl**: Parámetro obligatorio; definimos el codigo HTML que se va a renderizar; este código HTML se puede definir dentro del las comillas o asociarlo a un HTML
+  * **styleUrls**: Parámetro optativo; definimos las hojas de estilo que vamos a asociar al componente
+* Export: Para que la clase sea visible y pueda ser importada dentro del módulo
+
+```
+import { Component } from '@angular/core';
+
+@Component({
+  selector: 'amb-home',
+  templateUrl: './home.component.html',
+  styleUrls: ['./home.component.scss']
+})
+export class HomeComponent {
+  title = 'home';
+}
+
+```
+* Todo componente debe estar registrado dentro de un módulo
+  * El componente solo es visible y usado dentro de los mismos componentes registrados dentro del módulo; y en los módulos donde se tengan importado el módulo
+  * El componente es registrado del parametro de declarations; colocamos el nombre de la clase
+
+![image](https://user-images.githubusercontent.com/69709834/199563826-58a3e192-b114-453e-9c6a-40d2fb3e828a.png)
