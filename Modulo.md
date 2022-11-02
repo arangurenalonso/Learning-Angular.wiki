@@ -4,7 +4,7 @@
   * **declarations**: Registramos los módulos que hemos hecho.
   * **imports**: 
   * **providers**: 
-  * **bootstrap**: Indica el módulo de inicio; módulo que se va a mostrar al momento de levantar el proyecto.
+  * **bootstrap**: Indica el módulo que se va a renderizar al momento de cargar el aplicativo.
 
 ```
 import { NgModule } from '@angular/core';
