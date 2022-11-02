@@ -26,6 +26,8 @@
   * **templateUrl**: Parámetro obligatorio; definimos el codigo HTML que se va a renderizar; este código HTML se puede definir dentro del las comillas o asociarlo a un HTML
   * **styleUrls**: Parámetro optativo; definimos las hojas de estilo que vamos a asociar al componente
 * Export: Para que la clase sea visible y pueda ser importada dentro del módulo
+* Campo: Es como una propiedad de la clase
+  * Ejemplo: title = 'home';
 
 ```
 import { Component } from '@angular/core';
