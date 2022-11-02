@@ -24,7 +24,8 @@
       * Atributo: Usualmente usamos para las directivas
         * Ejemplo -> selector: '[amb-home]',
   * **templateUrl**: Parámetro obligatorio; definimos el codigo HTML que se va a renderizar; este código HTML se puede definir dentro del las comillas o asociarlo a un HTML
-  * **styleUrls**: Parámetro optativo; definimos las hojas de estilo que vamos a asociar al componente
+  * **styleUrls**: Parámetro optativo; definimos las reglas de estilos para nuestros compoenntes.
+    * Puedo definir varias reglas de estilos 
     * Los estilos definidos solo son aplicables dentro del componente
 ![image](https://user-images.githubusercontent.com/69709834/199596370-2105e791-ec85-47e6-b9df-d4878e452fb9.png)
 
