@@ -55,8 +55,8 @@ ng serve --port 4500
 
 ## Generador de Angular
 ### Crear un componente
-<p><b>NOTA: </b>Al no especificar ningún módulo; automaticamente angular lo une al modulo de la carpeta donde se está creando el componente o el más próximo</p>
-<p><nombre del componente> -> Debe definirse como camel case</p>
+<p><b>NOTA 1: </b>Al no especificar ningún módulo; automaticamente angular lo une al modulo de la carpeta donde se está creando el componente o el más próximo</p>
+<p><b>NOTA 2: </b>El nombre del componente, debe definirse como camel case</p>
 
 * Forma básica
 ```
