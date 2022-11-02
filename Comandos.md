@@ -13,7 +13,6 @@
 ng new <Nombre del proyecto>
 ```
 * Crear el proyecto + la aplicación con prefijo -> (Prefijo del nombre del selector)
-
 ```
 ng new <Nombre del proyecto> --prefix <Nombre de prefijo>
 ```
@@ -26,6 +25,8 @@ ng new <Nombre del proyecto> --create-application=false
 
 ```
 ng generate application <Nombre de la aplicación> --prefix <Nombre de prefijo>
+
+ng g application <Nombre de la aplicación> --prefix <Nombre de prefijo>
 ```
 
 
