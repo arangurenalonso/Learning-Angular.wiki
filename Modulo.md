@@ -4,8 +4,8 @@
   * **declarations**: Registramos los módulos que hemos hecho.
   * **imports**: 
   * **providers**: 
-  * **bootstrap**: Indica el módulo que se va a renderizar al momento de cargar el aplicativo.
-    * NOTA: Tener en cuenta que al momento de cambiar el componente; tambien debemos de cambiar el selector definido en el archivo index.html
+  * **bootstrap**: Indica el/los módulo que se va a renderizar al momento de cargar el aplicativo; que están definidos en el archivo index.html.
+    * NOTA: Tener en cuenta que al momento de cambiar y/o agregar un componente; tambien debemos de cambiar y/o agregar el selector dentro del archivo index.html
 
 ```
 import { NgModule } from '@angular/core';
