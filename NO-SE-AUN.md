@@ -1,31 +1,4 @@
 # Interpolaciones de Angular
 * Mostrar los campos dentro del template del componente
 
-
-```
-import { Component, OnInit } from '@angular/core';
-
-@Component({
-  selector: 'amb-home',
-  templateUrl: './home.component.html',
-  styleUrls: ['./home.component.scss']
-})
-export class HomeComponent implements OnInit {
-  title="Bienvenido"
-
-  constructor() { }
-
-  ngOnInit(): void {
-  }
-
-}
-
-
-<p>{{title}}</p>
-
-
-h1{
-    color: red;
-}
-
-```
+![image](https://user-images.githubusercontent.com/69709834/199597314-6518b3b3-f5e0-4ca9-8b81-e108eb8de152.png)
