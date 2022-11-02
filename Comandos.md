@@ -53,11 +53,33 @@ ng serve --o
 ng serve --port 4500
 ```
 
-## Crear un componente
-<p>No es necesario detener el servidor de angular</p>
+## Generador de Angular
+### Crear un componente
+<p><b>NOTA: </b>Al no especificar ningún módulo; automaticamente angular lo une al modulo de la carpeta donde se está creando el componente o el más próximo</p>
+<p><nombre del componente> -> Debe definirse como camel case</p>
 
+* Forma básica
 ```
 ng generate component <nombre del componente> 
 ng g c <nombre del componente>
+```
+* Sin generar algún archivo testing
+
+```
+ng g c <nombre del componente> --skip-tests
+```
+
+* Sin generar algún archivo HTML
+
+```
+ng g c <nombre del componente> --inline-template
+```
+* Sin generar algún archivo CSS
+```
+ng g c <nombre del componente> --inline-style
+```
+* Crear los archivos sin estar dentro de una carpeta 
+```
+ng g c <nombre del componente> --flat
 ```
 
