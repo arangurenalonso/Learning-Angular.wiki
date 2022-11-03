@@ -47,7 +47,7 @@ export class HomeComponent {
 
 ```
 * Todo componente debe estar registrado dentro de un módulo
-  * El componente solo es visible y usado dentro de los mismos componentes registrados dentro del módulo; y en los módulos donde se tengan importado el módulo
+  * Los componentes que están registrados dentro del mismo módulo; por defecto se pueden ver entre ellos; es decir un componente solo es visible y usado por los componentes registrados dentro del mismo módulo.
   * El componente es registrado del parametro de declarations; colocamos el nombre de la clase
 
 ![image](https://user-images.githubusercontent.com/69709834/199563826-58a3e192-b114-453e-9c6a-40d2fb3e828a.png)
