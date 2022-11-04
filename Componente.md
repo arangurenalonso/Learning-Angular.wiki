@@ -35,11 +35,14 @@ export class HomeComponent {
 }
 
 ```
-* Todo componente debe estar registrado dentro de un módulo
-  * No puedes registrar los componentes en más de 1 módulo
-  * Para usar un componente de un módulo en otro módulo se debe de importar el módulo que contiene el componente dentro del otro módulo donde se desea usar el componente.
-  * Los componentes que están registrados dentro del mismo módulo; por defecto se pueden ver entre ellos; es decir un componente solo es visible y usado por los componentes registrados dentro del mismo módulo.
-  * El componente es registrado del parametro de declarations; colocamos el nombre de la clase
+
+# Registro de un componente
+<p>Todo componente debe estar registrado dentro de un módulo</p>
+
+* No puedes registrar los componentes en más de 1 módulo
+* Para usar un componente de un módulo en otro módulo se debe de importar el módulo que contiene el componente dentro del otro módulo donde se desea usar el componente.
+* Los componentes que están registrados dentro del mismo módulo; por defecto se pueden ver entre ellos; es decir un componente solo es visible y usado por los componentes registrados dentro del mismo módulo.
+* El componente es registrado dentro del módulo en el parametro declarations; especificando el nombre de la clase del componente
 
 ![image](https://user-images.githubusercontent.com/69709834/199563826-58a3e192-b114-453e-9c6a-40d2fb3e828a.png)
 
@@ -49,7 +52,9 @@ export class HomeComponent {
   * Selecto de clase: `<div class=".amb-home"></div>`; es decir busca una etiqueta que tenga la clase definida en el selector.
   * Selecto de clase: `<div amb-home></div>`.; es decir busca cualquier etiqueta que tenga el atributo definido en el selector
 
-
+# 
+User tiene que ser necesariamente una propiedad o un método de la clase app component; porque el HTML pertenece al app compoennt
+no se puede hacer referencia a una propiedad de otra clase, solo se hace referencia a la propiedades y metodos definidos dentro de la clase del componente
 
 
 
