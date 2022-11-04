@@ -46,7 +46,7 @@ export class HomeComponent {
 
 ![image](https://user-images.githubusercontent.com/69709834/199563826-58a3e192-b114-453e-9c6a-40d2fb3e828a.png)
 
-# Cargar componente
+# Cargar componente en otro componente
 <p><b>NOTA:</b> Cada componente tiene comportamiento único, debido a que se crea una instancia de clase cada vez que se carga un componente; es decir si un componente es cargado/inyectado varias veces (Mediante la directiva ngfor o colocando el selector varias veces), cada uno de ellos tiene un comportamiento único; ya que, se crea una instancia de clase cada vez que es cargado, por ende son diferentes de los otros; por este motivo cada componente es totalmente individual</p>
 
 ## A través del selector.
