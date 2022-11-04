@@ -7,11 +7,11 @@
 * @Component -> Decorador que indica que la clase es un componente; recibe como parámetro lo siguiente
   * **selector**: Parámetro obligatorio; donde definimos el selector que utilizaremos para cargar el componente dentro de de otros componentes; el selector se puede definir como:
       * Etiqueta: Usualmente usamos selectores tipo etiqueta para llamar a los componentes
-        * Ejemplo -> selector: 'amb-home',
+        * Ejemplo -> selector: 'amb-home'; busca dentro del template alguna etiqueta definido con el nombre del selector
       * Clase: No es usado
-        * Ejemplo -> selector: '.amb-home',
+        * Ejemplo -> selector: '.amb-home',  busca una etiqueta que tenga la clase definida en el selector.
       * Atributo: Usualmente usamos para las directivas
-        * Ejemplo -> selector: '[amb-home]',
+        * Ejemplo -> selector: '[amb-home]', busca cualquier etiqueta que tenga el atributo definido en el selector
   * **templateUrl**: Parámetro obligatorio; vinculo un archivo HTML al componente en donde definimos el codigo HTML que se va a renderizar. 
   * **styleUrls**: Parámetro optativo; definimos las reglas de estilos para nuestros compoenntes.
     * Puedo definir varias reglas de estilos 
@@ -46,15 +46,26 @@ export class HomeComponent {
 
 ![image](https://user-images.githubusercontent.com/69709834/199563826-58a3e192-b114-453e-9c6a-40d2fb3e828a.png)
 
-#  Llamado del componente en otro HTML
-* El llamado del componente se realiza a través del selector definido en el componente
-  * Selector de etiqueta: `<amb-home></amb-home>`.
-  * Selecto de clase: `<div class=".amb-home"></div>`; es decir busca una etiqueta que tenga la clase definida en el selector.
-  * Selecto de clase: `<div amb-home></div>`.; es decir busca cualquier etiqueta que tenga el atributo definido en el selector
+# Cargar componente
+<p><b>NOTA:</b> Cada componente tiene comportamiento único, debido a que se crea una instancia de clase cada vez que se carga un componente; es decir si un componente es cargado/inyectado varias veces (Mediante la directiva ngfor o colocando el selector varias veces), cada uno de ellos tiene un comportamiento único; ya que, se crea una instancia de clase cada vez que es cargado, por ende son diferentes de los otros; por este motivo cada componente es totalmente individual</p>
 
-# 
-User tiene que ser necesariamente una propiedad o un método de la clase app component; porque el HTML pertenece al app compoennt
-no se puede hacer referencia a una propiedad de otra clase, solo se hace referencia a la propiedades y metodos definidos dentro de la clase del componente
+## A través del selector.
+* El llamado del componente se realiza a través del selector definido en el componente
+* El Selector puede estar definido de 3 maneras
+  * Selector de etiqueta: `<amb-home></amb-home>` **Selector Por defecto para componentes**
+  * Selecto de clase: `<div class=".amb-home"></div>`.
+  * Selecto de Atributo: `<div amb-home></div>`.
+![image](https://user-images.githubusercontent.com/69709834/199740643-bf3d2b29-9108-43c2-a0a2-9102e08b198e.png)
+
+## A través de las rutas 
+
+
+## Carga dinámica
+
+# Atributo de Componente (campo del componente)
+* El HTML Vinculado al componente solo puede usar los Atributos y/o Métodos definidos dentro de la clase del componnente asociado en el TS; es decir el template solo hace referencia a las propiedades y metodos definidos dentro de la clase del componente.
+* El HTML del componente no puede hacer referencia a una propiedad de otra clase, tiene que ser necesariamente una propiedad o un método de la clase.
+
 
 
 
