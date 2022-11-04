@@ -1,14 +1,3 @@
-# Conceptos Básico
-## Decorador
-* Que es? Función que agrega funcionalidades (Atributos o métodos) a una clase, propiedad, método o a un parametro. 
-* los decoradores no funcionan en tiempo de ejecución sino en tiempo de compilación, antes de ejecutar el programa.
-* todos los decoradores de javascript empiezan con @
-* Todos los decoradores pertenecen a la librería de Angular '@angular/core';
-
-
-
-***
-
 # Nomenclatura
 * El nombre del archivo de componente debe tener como primera extención component y como segunda extención el ts que indica que es un archivo TypeScript.
   * <nombre componente minuscula>.component.ts Ejm: home.component.ts
