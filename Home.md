@@ -3,3 +3,4 @@
 * Tipos
   * [Componente](https://github.com/arangurenalonso/Learning-Angular/wiki/Componente)
   * [Modulo](https://github.com/arangurenalonso/Learning-Angular/wiki/Modulo)
+* [Directivas](https://github.com/arangurenalonso/Learning-Angular/wiki/Directivas)
