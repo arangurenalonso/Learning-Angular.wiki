@@ -8,7 +8,7 @@
 
 ![image](https://user-images.githubusercontent.com/69709834/200413903-abe4389d-db90-4888-b17d-04e60435045b.png)
 
-
+* IMPORTANTE: Al momento de enviar el objeto se envia la variable por referencia; significa que además de pasar el valor tambien se pasa la referencia a la variable original. De este modo, si el valor cambia dentro del componente hijo, también cambiará en la variable original
 
 ## OutPuts 
 * Envia valor desde el componente hijo hasta el componente padre
