@@ -1,4 +1,11 @@
 # Conceptos Básico
+## Definir una variable
+* <nombre_variable>:<Tipo_Dato>=new User();
+* En TypeScript siempre los campos debe tener asignado un valor
+* Para que una variable pueda recibir valores nulos
+  * let user?:User;
+
+
 ## Decorador
 * Que es? Función que agrega funcionalidades (Atributos o métodos) a una clase, propiedad, método o a un parametro. 
 * los decoradores no funcionan en tiempo de ejecución sino en tiempo de compilación, antes de ejecutar el programa.
