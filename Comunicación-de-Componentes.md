@@ -1,53 +1,13 @@
 # Inputs y OutPuts
 ## Input
-* Envian valor desde el componente padre al componente hijo 
-* Los inputs que definimos se pasan como atributos
+* Finalidad: Pasar uno o más objetos desde el componente padre al componente hijo.
+* Definir un @Input() dentro del componente hijo para cada objeto que se va a enviar desde el componente padre.
+* Inyectamos el componente hijo dentro del componente padre a través del selecto de su selector.
+* Los @Inputs que definimos en el componente; se convierten en atributos del selector del componente
+* El objeto que se envia del componente se hace a través del atributo que se desea asociar
 
-```
-import { Component } from '@angular/core';
-import { User } from './users/model/user.model';
+![image](https://user-images.githubusercontent.com/69709834/200413903-abe4389d-db90-4888-b17d-04e60435045b.png)
 
-@Component({
-  selector: 'amb-root',
-  templateUrl: './app.component.html',
-  styleUrls: ['./app.component.scss']
-})
-export class AppComponent {
-
-  title = 'appAmbulance';
-  user:User={name:"Alonso",age:30}
-
-}
-
-
-
-<h1>{{title}}</h1>
-<amb-users [user]="user"></amb-users>
-
-
-import { Component, OnInit,Input } from '@angular/core';
-import { User } from './model/user.model';
-
-@Component({
-  selector: 'amb-users',
-  templateUrl: './users.component.html',
-  styleUrls: ['./users.component.scss']
-})
-export class UsersComponent implements OnInit {
-
-  constructor() { }
-  @Input ()user:User=new User()
-
-  ngOnInit(): void {
-  }
-
-}
-
-
-<p>Username: {{user.name}} - Age: {{user.age}}</p>
-
-
-```
 
 
 ## OutPuts 
