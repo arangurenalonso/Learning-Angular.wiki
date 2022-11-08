@@ -52,13 +52,3 @@ class SimpleChange {
 * Envia información desde el componente hijo hacia el componente padre
 * los inputs que definamos se pasan como atributos
 
-
-# Eventos 
-* Interceptar un Evento
-## Click
-* Evento del Mouse al dar click a un elemento del DOM
-## 
-
-
-## Objeto de contexto (this) para hacer referencia a los campos (Propiedades)
-
