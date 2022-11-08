@@ -1,4 +1,14 @@
 # Conceptos Básico
+## defer
+* Significa que el script se va a descargar pero no se va a ejecutar hasta que el HTML se haya renderizado, se haya mostrado por completo
+* Al colocar un script es importante usar el defer paa que se ejecute el script una vez que se hayan cargado todos los elementos asi ya no tendremos problemas q no encuentra alguna referencia Ejemplo:
+```
+    <script
+      src="https://cdn.jsdelivr.net/npm/bootstrap@5.2.2/dist/js/bootstrap.bundle.min.js"
+      defer
+    ></script>
+```
+
 ## Definir una variable
 * <nombre_variable>:<Tipo_Dato>=new User();
 * En TypeScript siempre los campos debe tener asignado un valor
