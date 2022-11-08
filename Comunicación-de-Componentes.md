@@ -1,4 +1,3 @@
-
 # Inputs y OutPuts
 ## Input
 * Finalidad: Pasar uno o más objetos desde el componente padre al componente hijo.
