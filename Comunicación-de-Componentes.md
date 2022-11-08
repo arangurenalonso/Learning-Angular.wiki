@@ -20,7 +20,13 @@
 
 ![image](https://user-images.githubusercontent.com/69709834/200563430-00d4e98d-ad3f-4618-b0a6-ffcf45a8a208.png)
 
-* Cambiar la instancia de la variable de referencia desde el componente Padre.    
+### ngOnChanges
+* Cambiar la instancia de la variable que se pasa como referencia desde el componente Padre a los componentes hijos.  Ejm: El boton "cambiar usuario desde el padre" del "Componente Padre" **cambia la instancia del objeto pasado por referencia "user"** desde el componente padre
+  * los cambios se veran reflejados dentro de todos los componentes hijos; los componentes hijos van a detectar el cambio realizado en el componente padre y actualizarán el valor de la variable de referencia.
+  * 
+
+![image](https://user-images.githubusercontent.com/69709834/200585264-d734d32e-0a12-431c-8533-68c303dede0f.png)
+
 
 
 
