@@ -10,13 +10,18 @@
 ![image](https://user-images.githubusercontent.com/69709834/200413903-abe4389d-db90-4888-b17d-04e60435045b.png)
 
 * IMPORTANTE: Al momento de enviar el objeto se envia la variable por referencia; significa que además de pasar el valor tambien se pasa la referencia a la variable original. De este modo, si el valor cambia dentro del componente hijo, también cambiará en la variable original y de todos los componentes que se haya pasado esta variable por referencia.
-* Ejemplo: El boton "cambiar usuario" del "Componente Hijo - N°2"; cambia los atributos del campo "user" del componente, pero es la misma instancia. 
-  * NOTA: Como comentamos al dar click en el boton del "Componente Hijo - N°2" cambia los atributos del campo "user", pero como este campo es una variable que viene como referencia desde el componente padre, al cambiar los atributos del objeto también se van a ver afectados todos los campos donde se tenga la misma referencia; por tal motivo el cambio realizado en los atributos del campo del "Componente Hijo - N°2" también se va a ver reflejado en el campo del "Componente Padre" y a su vez en todos los campos de los componentes hijos que hacen referencia a esta variable; es por ello que a pesar que el cambio se realizó en el  "Componente Hijo - N°2" también se reflejo en el "Componente Hijo - N°1".
+* Ejm: El boton "cambiar usuario" del "Componente Hijo - N°2"; **cambia los atributos del campo "user" del componente, pero es la misma instancia**. 
+  * Como comentamos al dar click en el boton del "Componente Hijo - N°2" cambia los atributos del campo "user", pero como este campo es una variable que viene como referencia desde el componente padre, al cambiar los atributos del objeto también se van a ver afectados todos los campos donde se tenga la misma referencia; por tal motivo el cambio realizado en los atributos del campo del "Componente Hijo - N°2" también se va a ver reflejado en el campo del "Componente Padre" y a su vez en todos los campos de los componentes hijos que hacen referencia a esta variable; es por ello que a pesar que el cambio se realizó en el  "Componente Hijo - N°2" también se reflejo en el "Componente Hijo - N°1".
 
-![image](https://user-images.githubusercontent.com/69709834/200444864-f0fcc1dc-8ab0-4ca7-b6e5-026218e7dd6c.png)
+![image](https://user-images.githubusercontent.com/69709834/200560919-b5c98486-5a20-45b7-86b5-749e6553f1c2.png)
 
-  * NOTA 2: lo mencionado anteriormente solo funciona si no se cambia la instancia de objeto pasado por referencia; es decir si se cambia los atributos del objeto pasado, en el caso que se cambia la instancia, los cambios solo se van a ver reflejado en el componente hijo, salvo que el cambio se realize en el componente padre, en ese caso los cambios se van a ver reflejado en los componentes hijos que reciben la variable de referencia.
-  * NOTA 3: En el caso de las variables de datos primitivos como string, number, boolean; si el cambio se realiza en el componente hijo solo se va a ver reflejad dentro del componente hijo; ya que la referencia cambia.    
+* Cambiar la instancia de la variable de referencia desde el componente hijo. Ejm: El boton "cambiar usuario" del "Componente Hijo - N°2" **cambia la instancia del objeto pasado por referencia "user"**
+  * los cambios solo se verían reflejados dentro del componente hijo, más no se reflejaría el cambio en los demás campos donde se hace referencia a la variable de referencia, ya que la instancia del objeto sería distinta; por tal motivo el cambio solo se vería reflejado en el componente hijo N°2 más no en el componente padre ni en los demás componentes hijo que hacen referencia a la misma instancia.
+  *  NOTA: En el caso de las variables de datos primitivos como string, number, boolean; si el cambio se realiza en el componente hijo solo se va a ver reflejado dentro del componente hijo; ya que al modificar esta variable se estaría cambiando la referencia de la variable de dato primitivo.
+
+![image](https://user-images.githubusercontent.com/69709834/200563430-00d4e98d-ad3f-4618-b0a6-ffcf45a8a208.png)
+
+* Cambiar la instancia de la variable de referencia desde el componente Padre.    
 
 
 
