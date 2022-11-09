@@ -1,5 +1,4 @@
-# Inputs y OutPuts
-## Input
+# Input
 * Finalidad: Pasar uno o más objetos desde el componente padre al componente hijo.
 * Definir un @Input() dentro del componente hijo para cada objeto que se va a enviar desde el componente padre.
 * Inyectamos el componente hijo dentro del componente padre a través del selecto de su selector.
@@ -20,7 +19,7 @@
 
 ![image](https://user-images.githubusercontent.com/69709834/200563430-00d4e98d-ad3f-4618-b0a6-ffcf45a8a208.png)
 
-### ngOnChanges
+## ngOnChanges
 * Método que forma parte del ciclo de vida del componente.
 * Utilizar ngOnChanges cuando se quiera detectar los cambios de las variables decoradas con @Input. recordar que solo los cambios del componente padre ejecuta esta función, el beneficio es que nos permite interceptar el cambio al momento que se realiza y poder ejecuutar otras operaciones.
 * El método se ejecuta 
@@ -45,7 +44,7 @@ class SimpleChange {
 ![image](https://user-images.githubusercontent.com/69709834/200626610-26517242-0b9c-49e5-9b18-826c5a2fcda6.png)
 
 
-## OutPuts 
+# OutPuts 
 * Envia información desde el componente hijo hacia el componente padre
 * Los @Outputs() definidos dentro del componente se convierten en atributos de salida que hace referencia a la información que va a ser emitida por el componente
 * Los @Outputs son de tipo EventEmitter
