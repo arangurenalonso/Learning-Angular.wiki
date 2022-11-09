@@ -1,0 +1,1 @@
+Solo es visible los campos publicos no los privados
