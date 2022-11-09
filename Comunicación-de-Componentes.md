@@ -56,5 +56,4 @@ class SimpleChange {
   * Para acceder a la información emitida:
     * En el selector colocamos el nombre del atributo entre parentesis ()
     * Igualamos a un método que va a tener como argumento el evento $event; este evento va a contener al objeto que se está emitiendo con el mismo tipo de dato definido
-* 
 
