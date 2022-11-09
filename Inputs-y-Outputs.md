@@ -21,16 +21,14 @@
 ![image](https://user-images.githubusercontent.com/69709834/200563430-00d4e98d-ad3f-4618-b0a6-ffcf45a8a208.png)
 
 ### ngOnChanges
-* Al cambiar la instancia de la variable que se pasa como referencia desde el componente Padre a los componentes hijos, actualiza la referencia de la variable en los componentes hijos.
-* Ejm: El boton "cambiar usuario desde el padre" del "Componente Padre" **cambia la instancia del objeto pasado por referencia "user"** desde el componente padre  
-  * los cambios se veran reflejados dentro de todos los componentes hijos; los componentes hijos van a detectar (Mediante el Change Detector de Angular) el cambio realizado en el componente padre y actualizarán el valor de la variable de referencia.
-  *  Cada vez que en el componente padre cambia la variable de referencia por otra instancia, ejecuta el método del ciclo de vida del componente ngOnChanges detectando el cambio que se ha realizado.
-    * Tener en cuenta que los cambios producidos desde el componente hijo no llama al método ngOnChanges(),
-    * Este método también se ejecuta despues de ejecutar el método ngOnInit() que también pertenece al ciclo de vida del componente, recibiendo el objeto pasado por referencia por primera vez
-    * Recordar que esté método solo es invocado cuando se cuenta con variables decoradas con @Input(). Esto quiere decir que si no cuento con propiedades Input dentro de la componente hijo, el método ngOnChanges nunca será invocado.
-    *  Utilizar ngOnChanges cuando se quiera detectar los cambos de las variables decoradas con @Input. recordar que solo los cambios del componente padre ejecuta esta función.
-    * Recordar que los cambios desde el componente padre seguiran actualizando el valor de la propiedad del componente hijo incluso sin implementar el método ngOnChanges, el beneficio es que nos permite interceptar el cambio al momento que se realiza y poder ejecuutar otras operaciones. 
-    * El método ngOnChanges() recibe como parámetro los cambios producidos en el componente padre como una instancia de SimpleChanges cuya estructura es.
+* Método que forma parte del ciclo de vida del componente.
+* Utilizar ngOnChanges cuando se quiera detectar los cambios de las variables decoradas con @Input. recordar que solo los cambios del componente padre ejecuta esta función, el beneficio es que nos permite interceptar el cambio al momento que se realiza y poder ejecuutar otras operaciones.
+* El método se ejecuta 
+  1. Despues del método ngOnInit() que también pertenece al ciclo de vida del componente; cuando recibe al objeto de referencia por primera vez.
+  2. Cada vez que en el componente padre cambia la variable de referencia que pasa hacia el componente hijo; Tener en cuenta que los cambios producidos desde el componente hijo no llama al método ngOnChanges().
+* Recordar que esté método solo es invocado cuando se cuenta con variables decoradas con @Input(). Esto quiere decir que si no cuento con propiedades Input dentro de la componente hijo, el método ngOnChanges nunca será invocado.
+* **IMPORTANTE**: Recordar que los cambios desde el componente padre seguiran actualizando el valor de la propiedad del componente hijo incluso sin implementar el método ngOnChanges
+* El método ngOnChanges() recibe como parámetro los cambios producidos en el componente padre como una instancia de SimpleChanges cuya estructura es.
 ```
 class SimpleChange {
   constructor(previousValue: any, currentValue: any, firstChange: boolean)
@@ -40,6 +38,9 @@ class SimpleChange {
   isFirstChange(): boolean
 }
 ```
+* Ejm: El boton "cambiar usuario desde el padre" del "Componente Padre" **cambia la instancia del objeto pasado por referencia "user"** desde el componente padre  
+  * los cambios se veran reflejados dentro de todos los componentes hijos; los componentes hijos van a detectar (Mediante el Change Detector de Angular) el cambio realizado en el componente padre y actualizarán el valor de la variable de referencia.
+  * Los cambios van a ser interceptados por el método ngOnChange que mandaremos a la consola los cambios producidos
 
 ![image](https://user-images.githubusercontent.com/69709834/200626610-26517242-0b9c-49e5-9b18-826c5a2fcda6.png)
 
