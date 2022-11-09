@@ -3,7 +3,7 @@
 * Finalidad: Pasar uno o más objetos desde el componente padre al componente hijo.
 * Definir un @Input() dentro del componente hijo para cada objeto que se va a enviar desde el componente padre.
 * Inyectamos el componente hijo dentro del componente padre a través del selecto de su selector.
-* Los @Inputs que definimos en el componente; se convierten en atributos del selector del componente y va entre corchetes []
+* Los @Inputs que definimos en el componente; se convierten en atributos del selector del componente y va entre corchetes []; aunque no es necesario
 * El objeto que se envia del componente se hace a través del atributo que se desea asociar
 
 ![image](https://user-images.githubusercontent.com/69709834/200413903-abe4389d-db90-4888-b17d-04e60435045b.png)
@@ -46,5 +46,15 @@ class SimpleChange {
 
 ## OutPuts 
 * Envia información desde el componente hijo hacia el componente padre
-* los inputs que definamos se pasan como atributos
-* Los @Outputs() definidos dentro del componente se convierten en atributos del selector del componente que hace referencia a la información que va a ser emitida por el componente y va entre parentesis ()
+* Los @Outputs() definidos dentro del componente se convierten en atributos de salida que hace referencia a la información que va a ser emitida por el componente
+* Los @Outputs son de tipo EventEmitter
+  * Las salidas siempre son emisores 
+  * La clase EventEmitter es una clase generica; por tal motivo se tiene que especificar el tipo de dato del valor que se está emitiendo.
+* La recepción de la salida la información del componente hijo se realiza a través del atributo de salida.
+  * Las salidas estan basadas en eventos; es decir para recepcionar las salidas debemos de capturar los el evento producido por el EventEmiter
+  * El atributo tendrá el mismo nombre de la propiedad definida en el output.
+  * Para acceder a la información emitida:
+    * En el selector colocamos el nombre del atributo entre parentesis ()
+    * Igualamos a un método que va a tener como argumento el evento $event; este evento va a contener al objeto que se está emitiendo con el mismo tipo de dato definido
+* 
+
