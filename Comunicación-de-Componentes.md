@@ -44,10 +44,6 @@ class SimpleChange {
 ![image](https://user-images.githubusercontent.com/69709834/200626610-26517242-0b9c-49e5-9b18-826c5a2fcda6.png)
 
 
-
-
-
-
 ## OutPuts 
 * Envia información desde el componente hijo hacia el componente padre
 * los inputs que definamos se pasan como atributos
