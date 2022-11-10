@@ -6,3 +6,6 @@
 * Tiene el conocimiento del negocio.
 * contempla las reglas, restricciones y lógica del negocio
 * Se utiliza para agregar modificar eliminar un dato
+
+# Entidad simple
+* parte de la estructura de una entidad transaccional
