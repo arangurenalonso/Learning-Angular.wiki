@@ -22,9 +22,9 @@
 ## ngOnChanges
 * Método que forma parte del ciclo de vida del componente.
 * Utilizar ngOnChanges cuando se quiera detectar los cambios de las variables decoradas con @Input. recordar que solo los cambios del componente padre ejecuta esta función, el beneficio es que nos permite interceptar el cambio al momento que se realiza y poder ejecuutar otras operaciones.
-* El método se ejecuta 
-  1. Despues del método ngOnInit() que también pertenece al ciclo de vida del componente; cuando recibe al objeto de referencia por primera vez.
-  2. Cada vez que en el componente padre cambia la variable de referencia que pasa hacia el componente hijo; Tener en cuenta que los cambios producidos desde el componente hijo no llama al método ngOnChanges().
+* Cuando se ejecuta el método: 
+  1. Por primera vez; después del método ngOnInit() que también pertenece al ciclo de vida del componente; donde recibe al objeto de referencia por primera vez.
+  2. Cada vez que en el componente padre cambia la variable de referencia de la propiedad decorada con @Input() del componente hijo; Tener en cuenta que los cambios producidos desde el componente hijo no llama al método ngOnChanges().
 * Recordar que esté método solo es invocado cuando se cuenta con variables decoradas con @Input(). Esto quiere decir que si no cuento con propiedades Input dentro de la componente hijo, el método ngOnChanges nunca será invocado.
 * **IMPORTANTE**: Recordar que los cambios desde el componente padre seguiran actualizando el valor de la propiedad del componente hijo incluso sin implementar el método ngOnChanges
 * El método ngOnChanges() recibe como parámetro los cambios producidos en el componente padre como una instancia de SimpleChanges cuya estructura es.
