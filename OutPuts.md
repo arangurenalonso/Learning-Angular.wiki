@@ -12,3 +12,5 @@
     * En el selector colocamos el nombre del atributo entre parentesis ()
     * Igualamos a un método que va a tener como argumento el evento $event; este evento va a contener al objeto que se está emitiendo con el mismo tipo de dato definido
 
+![image](https://user-images.githubusercontent.com/69709834/207064744-fe659536-bdc8-4a3a-a222-ea2c9365c861.png)
+
