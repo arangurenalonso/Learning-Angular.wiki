@@ -7,5 +7,5 @@
 * [Directivas](https://github.com/arangurenalonso/Learning-Angular/wiki/Directivas)
 * [ViewChild And ViewChilden](https://github.com/arangurenalonso/Learning-Angular/wiki/ViewChild-ViewChildren)
 * Comunicación entre componentes
-  * [Inputs](https://github.com/arangurenalonso/Learning-Angular/wiki/Inputs-y-Outputs)
+  * [Inputs](https://github.com/arangurenalonso/Learning-Angular/wiki/Inputs)
   * [Outputs](https://github.com/arangurenalonso/Learning-Angular/wiki/OutPuts)
