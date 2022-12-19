@@ -18,5 +18,6 @@ npm install bootstrap@4.6.2
           },
          }
 ```
-
+# fontawesome
+* npm i @fortawesome/fontawesome-free
 
