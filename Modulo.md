@@ -7,7 +7,7 @@
   * NOTA: Tener en cuenta que al momento de cambiar y/o agregar un componente; tambien debemos de cambiar y/o agregar el selector dentro del archivo index.html
 > Modulos compartidos -> Cuando trabajemos con módulos compartidos
 * **imports**: Importamos módulos externos para que puedan ser usados dentro del módulo
-* **exports**: Indicamos los elementos interno (pipes, directivas,components) del componente que van a ser visible en otros módulos al momento de importarlo.
+* **exports**: Indicamos los elementos interno (pipes, directivas,components) del modulo que van a ser visible en otros módulos al momento de importarlo.
 
 
 ```
