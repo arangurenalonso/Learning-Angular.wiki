@@ -10,3 +10,6 @@ https://stackoverflow.com/questions/39366981/viewchild-in-ngif
     }
   }
 ```
+{ static: true } needs to be set when you want to access the ViewChild in ngOnInit.
+
+{ static: false } can only be accessed in ngAfterViewInit. This is also what you want to go for when you have a structural directive (i.e. *ngIf) on your element in your template.
