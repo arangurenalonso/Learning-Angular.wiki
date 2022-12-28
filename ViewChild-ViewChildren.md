@@ -2,6 +2,16 @@ Solo es visible los campos publicos no los privados
 @ViewChild with ng if
 https://stackoverflow.com/questions/39366981/viewchild-in-ngif
 ```
+  private selectCuentaBancaria: WidgetDropdownComponent<CompanyCuentaBancaria>;
+  @ViewChild("cuentaBancaria", { static: false })
+  set content(element: WidgetDropdownComponent<CompanyCuentaBancaria>) {
+    if (element) {
+      this.selectCuentaBancaria = element
+      this.listCuentasBancarias()
+    }
+  }
+```
+```
 @ViewChild("tablefirmantes", { static: false })
   set content(element) {
     if (element) {
