@@ -11,3 +11,6 @@
 * Comunicación entre componentes
   * [Inputs](https://github.com/arangurenalonso/Learning-Angular/wiki/Inputs)
   * [Outputs](https://github.com/arangurenalonso/Learning-Angular/wiki/OutPuts)
+* Formularios
+  * Template-Driven-Form
+  * Reactive-Form
