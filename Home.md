@@ -5,6 +5,7 @@
 * Tipos
   * [Componente](https://github.com/arangurenalonso/Learning-Angular/wiki/Componente)
   * [Modulo](https://github.com/arangurenalonso/Learning-Angular/wiki/Modulo)
+* [Arquitectura](https://github.com/arangurenalonso/Learning-Angular/wiki/Arquitectura)Falta
 * [Interpolación de componente](https://github.com/arangurenalonso/Learning-Angular/wiki/Interpolaci%C3%B3n)
 * [Directivas](https://github.com/arangurenalonso/Learning-Angular/wiki/Directivas)
 * [ViewChild And ViewChilden](https://github.com/arangurenalonso/Learning-Angular/wiki/ViewChild-ViewChildren)
