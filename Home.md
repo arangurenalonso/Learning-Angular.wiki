@@ -9,7 +9,7 @@
 * [Interpolación de componente](https://github.com/arangurenalonso/Learning-Angular/wiki/Interpolaci%C3%B3n)
 * [Directivas](https://github.com/arangurenalonso/Learning-Angular/wiki/Directivas)
   * Estructural
-    [NgFor](https://github.com/arangurenalonso/Learning-Angular/wiki/directiva-estructural-NgFor)
+    * [NgFor](https://github.com/arangurenalonso/Learning-Angular/wiki/directiva-estructural-NgFor)
 * [ViewChild And ViewChilden](https://github.com/arangurenalonso/Learning-Angular/wiki/ViewChild-ViewChildren)
 * Comunicación entre componentes
   * [Inputs](https://github.com/arangurenalonso/Learning-Angular/wiki/Inputs)
